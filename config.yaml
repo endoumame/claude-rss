@@ -1,0 +1,24 @@
+title: "Daily Trends Dashboard"
+
+feeds:
+  - name: "Hacker News"
+    url: "https://hnrss.org/frontpage"
+    category: "tech"
+  - name: "TechCrunch"
+    url: "https://techcrunch.com/feed/"
+    category: "tech"
+  - name: "BBC News"
+    url: "https://feeds.bbci.co.uk/news/rss.xml"
+    category: "world"
+
+x:
+  enabled: true
+  # リストベースのタイムライン取得（IT系リストのIDを指定）
+  list_ids: []
+  # 検索クエリ（リストが未設定の場合のフォールバック）
+  search_queries:
+    - "tech OR programming OR AI lang:en"
+  timeline_count: 20
+
+output_dir: "docs"
+archive: true
